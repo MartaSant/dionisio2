@@ -1,0 +1,68 @@
+{
+  "name": "Dionisio's Napulitan Barbery · L'arte del taglio classico",
+  "short_name": "Dionisio's",
+  "description": "Dionisio's Napulitan Barbery - L'arte del taglio classico a Napoli. Servizi di barbiere tradizionale con stile vintage.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0A0A0A",
+  "theme_color": "#8B4513",
+  "orientation": "portrait",
+  "scope": "/",
+  "lang": "it",
+  "dir": "ltr",
+  "icons": [
+    {
+      "src": "logo.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "logomini.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ],
+  "categories": ["lifestyle", "business"],
+  "screenshots": [],
+  "shortcuts": [
+    {
+      "name": "Servizi",
+      "short_name": "Servizi",
+      "description": "Visualizza i servizi disponibili",
+      "url": "/servizi.html",
+      "icons": [
+        {
+          "src": "logomini.png",
+          "sizes": "192x192"
+        }
+      ]
+    },
+    {
+      "name": "Prodotti",
+      "short_name": "Prodotti",
+      "description": "Vetrina prodotti",
+      "url": "/prodotti.html",
+      "icons": [
+        {
+          "src": "logomini.png",
+          "sizes": "192x192"
+        }
+      ]
+    },
+    {
+      "name": "Contatti",
+      "short_name": "Contatti",
+      "description": "Informazioni di contatto",
+      "url": "/contatti.html",
+      "icons": [
+        {
+          "src": "logomini.png",
+          "sizes": "192x192"
+        }
+      ]
+    }
+  ]
+}
+
